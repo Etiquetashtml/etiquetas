@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etiquetas HTML</title>
+    
+    <style>
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(130deg, rgb(25, 62, 92),rgb(4, 230, 199));
+            animation: fondo 5s infinite;
+            color: #333333;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+               background-size: 400% 400%;
+        }
+
+        @keyframes fondo{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+        
+        body > div {
+            max-width: 800px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.05);
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background-color: #dddddd;
+            margin: 30px auto;
+            max-width: 800px;
+        }
+
+        
+        h1, h2, h3, h4, h5, h6 { 
+            color: #2c3e50; 
+        }
+
+        
+        center h1 {
+            font-size: 2.5em;
+            color: #1a252f;
+            margin-bottom: 10px;
+        }
+        center p {
+            color: #666666;
+            font-size: 1.1em;
+        }
+
+        
+        .formularios, div {
+            width: 100%;
+            max-width: 600px !important;
+            margin: 40px auto;
+            background-image: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%) !important;
+            border-radius: 20px !important;
+            box-shadow: 0px 10px 30px rgba(0, 150, 255, 0.3) !important;
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .formularios h2 {
+            color: #ffffff;
+            margin-top: 0;
+            padding-top: 10px;
+        }
+
+        .formularios p {
+            text-align: left;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        form {
+            text-align: left;
+        }
+
+        
+        input[type="text"], 
+        input[type="password"], 
+        select, 
+        textarea {
+            width: 100%;
+            box-sizing: border-box;
+            font-size: 16px;
+            border-radius: 8px;
+            padding: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            background-color: rgba(255, 255, 255, 0.15);
+            color: #ffffff;
+            outline: none;
+            font-family: inherit;
+            transition: all 0.3s ease;
+        }
+
+        /* texto gris de ayuda agrupado */
+        input::placeholder, 
+        textarea::placeholder { 
+            color: rgba(255, 255, 255, 0.8); 
+        }
+
+        input[type="text"]:focus, 
+        input[type="password"]:focus, 
+        select:focus, 
+        textarea:focus {
+            background-color: rgba(255, 255, 255, 0.25);
+            border-color: #ffffff;
+            box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.3);
+        }
+
+
+        select option {
+            color: #333333;
+            background-color: #ffffff;
+        }
+
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 14px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 8px;
+            border: 0;
+            background-color: #ffffff;
+            color: #0084ff;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 10px;
+        }
+
+        input[type="submit"]:hover {
+            transform: translateY(-2px);
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .multimedia video, 
+        .multimedia audio, 
+        .multimedia img {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* diseño de la tabla */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            border: 1px solid #e0e0e0;
+        }
+        
+        th, td {
+            border: 1px solid #e0e0e0;
+            padding: 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f8f9fa;
+            color: #2c3e50;
+        }
+        
+        caption {
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+            color: #333333;
+        }
+
+
+        dt {
+            font-weight: bold;
+            color: #0084ff;
+            margin-top: 10px;
+        }
+        
+        dd {
+            margin-left: 20px;
+            color: #555555;
+            margin-bottom: 10px;
+        }
+
+        a {
+            display: inline-block;
+            background-color: #0084ff;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        
+        a:hover {
+            background-color: #006bce;
+        }
+        .p1 {
+            color: rgba(255, 255, 255, 0.774);
+        }
+    </style>
+</head>
+<body>
+
+<!-- body contiene todo el contenido visible de la pagina. -->
+
+<!-- center centra visualmente un bloque de contenido, aunque hoy suele reemplazarse con CSS. -->
+<center>
+    <!-- h1 es el titulo principal y el encabezado mas importante de la pagina. -->
+    <h1>Ejemplo Completo de Etiquetas HTML</h1>
+    <!-- p representa un parrafo de texto. -->
+    <p class="p1">Todas las etiquetas de html utilizadas asta ahora</p>
+</center>
+
+<hr>
+
+<!-- div agrupa contenido en bloques para organizarlo y aplicarle estilos. -->
+<div class="formularios">
+    <!-- h2 representa un subtitulo o encabezado de segundo nivel. -->
+    <h2>Formulario de Registro</h2>
+
+    <!-- form agrupa campos interactivos para capturar y enviar datos. -->
+    <form>
+        
+        <!-- input crea campos interactivos; aqui se usa para texto, contrasena y envio. -->
+        <input type="text" placeholder="Usuario">
+
+        <!-- br hace un salto de linea. -->
+        <br><br>
+
+
+        <input type="password" placeholder="Contraseña">
+
+        <br><br>
+
+        <p>Selecciona una tanda:</p>
+        <!-- select crea una lista desplegable de opciones. -->
+        <select>
+            <!-- option define cada alternativa dentro de un select. -->
+            <option>Mañana</option>
+            <option>Tarde</option>
+            <option>Noche</option>
+        </select>
+
+        <br><br>
+
+        <!-- textarea crea un area de texto para escribir varias lineas. -->
+        <textarea rows="4" cols="40" placeholder="Escribe un comentario"></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Enviar">
+    </form>
+</div>
+
+<hr>
+
+<div class="multimedia">
+    <h2>Contenido Multimedia</h2>
+
+    <!-- video incrusta un reproductor de video dentro de la pagina. -->
+    <video controls width="300" playsinline>
+        <!-- source indica el archivo multimedia que debe cargar un video o audio. -->
+        <source src="img/lloviendo.mp4" type="video/mp4">
+        Tu navegador no puede reproducir este video.
+    </video>
+
+
+    <br><br>
+
+    <!-- img inserta una imagen dentro de la pagina. -->
+    <img src="img/carro.jpeg" alt="Imagen del proyecto" width="250">
+        <br><br>
+        <!-- audio incrusta un reproductor de sonido dentro de la pagina. -->
+        <audio controls loop autoplay >
+        <source src="img/lloviendo.mp4" type="video/mp4">
+        Tu navegador no puede reproducir este video.
+    </audio>
+</div>
+
+
+<hr>
+
+<div>
+    <h2>Texto y Formato</h2>
+
+    <p>Este es un párrafo utilizando la etiqueta p.</p>
+
+    <p>
+        <!-- strong pone en negrita un texto y le da mayor relevancia semantica. -->
+        <strong>Texto importante</strong><br>
+        <!-- b pone el texto en negrita con una intencion visual. -->
+        <b>Texto en negrita</b><br>
+        <!-- i muestra texto en cursiva o con una voz distinta. -->
+        <i>Texto en cursiva</i><br>
+        <!-- em enfatiza un texto y normalmente se muestra en cursiva. -->
+        <em>Texto enfatizado</em><br>
+        <!-- u subraya el texto. -->
+        <u>Texto subrayado</u><br>
+        <!-- small muestra texto en un tamano mas pequeno. -->
+        <small>Texto pequeño</small><br>
+        Fórmula química: H
+        <!-- sub coloca texto por debajo de la linea base, como en formulas. -->
+        <sub>2</sub>O<br>
+        Potencia matemática: 2
+        <!-- sup coloca texto por encima de la linea base, como en exponentes. -->
+        <sup>3</sup>
+    </p>
+
+    <!-- cite marca una cita o referencia a una obra o frase. -->
+    <cite>“La práctica hace al maestro”.</cite>
+
+    <br><br>
+
+    <!-- font cambia el estilo del texto con HTML, aunque hoy se recomienda usar CSS. -->
+    <font color="blue">Texto usando la etiqueta font.</font>
+</div>
+
+<!-- hr crea una separacion tematica entre secciones. -->
+<hr>
+
+<div>
+    <h2>Encabezados</h2>
+
+    <h1>Título H1</h1>
+    <h2>Título H2</h2>
+    <!-- h3 es un encabezado de tercer nivel. -->
+    <h3>Título H3</h3>
+    <!-- h4 es un encabezado de cuarto nivel. -->
+    <h4>Título H4</h4>
+    <!-- h5 es un encabezado de quinto nivel. -->
+    <h5>Título H5</h5>
+    <!-- h6 es un encabezado de sexto nivel y el mas pequeno. -->
+    <h6>Título H6</h6>
+</div>
+
+<hr>
+
+<div>
+    <h2>Listas</h2>
+
+    <h3>Lista Ordenada</h3>
+    <!-- ol crea una lista ordenada o numerada. -->
+    <ol>
+        <!-- li representa cada elemento de una lista. -->
+        <li>Primer elemento</li>
+        <li>Segundo elemento</li>
+        <li>Tercer elemento</li>
+    </ol>
+
+    <h3>Lista Desordenada</h3>
+    <!-- ul crea una lista sin orden numerico, normalmente con vietas. -->
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <h3>Lista de Definición</h3>
+    <!-- dl crea una lista de definiciones o conceptos. -->
+    <dl>
+        <!-- dt representa el termino que se va a definir. -->
+        <dt>HTML</dt>
+        <!-- dd contiene la descripcion del termino anterior. -->
+        <dd>Lenguaje de marcado para páginas web.</dd>
+
+        <dt>CSS</dt>
+        <dd>Lenguaje utilizado para estilos.</dd>
+    </dl>
+</div>
+
+<hr>
+
+<div>
+    <h2>Tabla</h2>
+
+    <!-- table organiza datos en filas y columnas. -->
+    <table border="1">
+
+        <!-- caption agrega un titulo descriptivo a la tabla. -->
+        <caption>Horario de Clases</caption>
+
+        <!-- colgroup agrupa columnas para poder configurarlas en conjunto. -->
+        <colgroup>
+            <!-- col representa una columna dentro del grupo de columnas. -->
+            <col>
+            <col>
+        </colgroup>
+
+        <!-- thead agrupa la cabecera de la tabla. -->
+        <thead>
+            <!-- tr representa una fila de la tabla. -->
+            <tr>
+                <!-- th define una celda de encabezado. -->
+                <th>Día</th>
+                <th>Materia</th>
+            </tr>
+        </thead>
+
+        <!-- tbody agrupa el cuerpo principal de datos de la tabla. -->
+        <tbody>
+            <tr>
+                <!-- td define una celda de datos. -->
+                <td>Lunes</td>
+                <td>Matemáticas</td>
+            </tr>
+
+            <tr>
+                <td>Martes</td>
+                <td>Programación</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<hr>
+
+<div>
+    <h2>Enlace</h2>
+
+    <!-- a crea un hipervinculo para navegar a otra pagina o recurso. -->
+    <a href="https://www.google.com" target="_blank">
+        Ir a Google
+    </a>
+</div>
+
+</body>
+</html>
